@@ -1,5 +1,11 @@
 # Thingithon links etc.
+# TTN application details
+I have registered an application on TTN called Thingithon.  Its APPEUI is **70B3D57ED0000327**  and the ACCESS KEY is **mtfHdaqXFSLv0Vu2QuW38vy3XxYfuXwTaWcOWSpcaYA=**  which you'll need to authenticate with Mosquitto.  
+To subscribe to the messages on Mosquitto follow [this guide](https://staging.thethingsnetwork.org/wiki/Backend/Connect/Application#connect-an-application_streaming-data_mqtt-broker) or [this one](https://staging.thethingsnetwork.org/applications/70B3D57ED0000327/getting-data) which offers some node.js code in addition to the mosquitto topic. 
+ 
+Currently there are no devices registered.  They can be registered [here](https://staging.thethingsnetwork.org/applications/70B3D57ED0000327)  
 
+# Links  
 ## Reading Hotspot
 [Reading Hotspot wiki](https://github.com/Thingitude/project-wiki/wiki/Reading-Hotspot-project) - explains a bit about what the project is and how the devices work  
 [Reading Hotspot code](https://github.com/Thingitude/Hotspot) - repository for the Reading Hotspot project  
