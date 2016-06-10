@@ -13,9 +13,9 @@
 [TTN Forum](http://forum.thethingsnetwork.org/) - great for support on The Things Network
 
 ## Local TTN sites
-[Thingitude](http://thingitude.com) - promoting community driven IoT projects
-[TTN Reading](http://ttnreading.org) - our website/wiki ...but Thingitude is the future
-[Facebook](https://facebook.com/ttnreading)
+[Thingitude](http://thingitude.com) - promoting community driven IoT projects  
+[TTN Reading](http://ttnreading.org) - our website/wiki (may be replaced with Thingitude)  
+[Facebook](https://facebook.com/ttnreading)  
 [Google+](https://plus.google.com/u/0/communities/115403207135763255186)
 
 
